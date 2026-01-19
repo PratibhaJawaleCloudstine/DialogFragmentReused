@@ -1,0 +1,46 @@
+<mvc:View
+    controllerName="empcapnsp.empcapui.controller.Master"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Employees">
+
+        <Table
+            id="employeesTable"
+            items="{ path: '/Employees' }"
+            itemPress=".onItemPress">
+
+            <headerToolbar>
+               <Toolbar>
+                    <Title text="Employee List"/>
+                    <ToolbarSpacer/>
+                    <Button text="Add Employee" press=".onAdd"/>
+                    <SearchField width="20rem" liveChange=".onSearch"/>
+                </Toolbar>
+
+            </headerToolbar>
+
+            <columns>
+                <Column><Text text="Emp ID"/></Column>
+                <Column><Text text="Name"/></Column>
+                <Column><Text text="Department"/></Column>
+                <Column><Text text="Role"/></Column>
+                <Column><Text text="Email"/></Column>
+            </columns>
+
+            <items>
+                <ColumnListItem type="Active">
+                    <cells>
+                        <Text text="{EmpID}"/>
+                        <Text text="{Name}"/>
+                        <Text text="{Department}"/>
+                        <Text text="{Role}"/>
+                        <Text text="{Email}"/>
+                    </cells>
+                </ColumnListItem>
+            </items>
+
+        </Table>
+
+    </Page>
+</mvc:View>

@@ -1,0 +1,28 @@
+<mvc:View
+    controllerName="empcapnsp.empcapui.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+<Page
+    id="page"
+    title="Employee"
+    showNavButton="true"
+    navButtonPress=".onCancel">
+
+    <content>
+        <core:Fragment
+            fragmentName="empcapnsp.empcapui.fragment.EmployeeForm"
+            type="XML" />
+    </content>
+
+    <footer>
+        <Toolbar>
+            <ToolbarSpacer/>
+            <Button text="Save" type="Emphasized" press=".onSave"/>
+            <Button text="Cancel" press=".onCancel"/>
+        </Toolbar>
+    </footer>
+
+</Page>
+</mvc:View>

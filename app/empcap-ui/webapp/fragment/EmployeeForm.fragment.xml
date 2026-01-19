@@ -1,0 +1,29 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form">
+
+  <form:SimpleForm editable="true">
+
+    <Label text="Employee ID" />
+    <Input value="{EmpID}"   enabled="{view>/createMode}"/>
+
+    <Label text="Name" />
+    <Input value="{Name}" />
+
+    <Label text="Department" />
+    <Input
+        value="{Department}"
+        showValueHelp="true"
+        valueHelpRequest=".onVH" />
+
+    <Label text="Role" />
+    <Input value="{Role}" />
+
+    <Label text="Email" />
+    <Input value="{Email}" />
+
+</form:SimpleForm>
+
+
+</core:FragmentDefinition>
